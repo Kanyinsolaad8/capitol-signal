@@ -3,7 +3,7 @@
  "start_gbp": 500.0,
  "fx_fee": 0.0015,
  "slots": 5,
- "last_run": "2026-12-01",
+ "last_run": "2026-12-02",
  "rules_version": 3,
  "rules": "The \u00a3500 paper test. Two strategies side by side, plus the S&P 500 as the yardstick.\n\n  copy      Autopilot-style: copy freshly filed buys (biggest reported amounts first); sell only when a\n            politician who bought it files a sale.\n  filtered  Your version. Buy only when ALL of these hold:\n              - Political link >= 1 of 3 (several members bought, committee link, bill link)\n              - analysts rate it Buy or Strong Buy, and the mean target is >= 15% above the price\n              - Market checks >= 4 of 7 (consensus, upside, EPS growth, cheaper than peers, analyst\n                momentum, estimates rising, new US government contracts)\n              - results are not due within 7 days, and analysts are not turning negative\n            Sell when a buyer files a sale, analysts cut to Hold or worse, upside to target falls under 5%\n            (or the target is reached), analysts turn negative (2+ downgrades or target cuts in 30 days,\n            more than upgrades), or the price falls 15% below entry (stop-loss).\n  sp500     The same \u00a3500 put into the S&P 500 (SPY) on day one and left alone.\n\nPaper money only: nothing here connects to a broker. Each strategy models the same \u00a3500 so you can see which\none you'd rather have put your real \u00a3500 into. Cash is held in pounds; every buy and sell converts at that\nday's GBP/USD rate with a 0.15% currency fee (typical of UK app brokers). Fills use the latest closing price\nand fractional shares. 5 slots: each new buy uses the free cash divided by the empty slots.\n\nNote: on 28 Oct 2026 the political-link bar was lowered from 2 of 3 to 1 of 3, and buys that analysts are turning against were blocked. The test was replayed from day one (18 Oct) under these rules rather than restarted: each day used the previous close and only the filings known by then. Analyst data came from the 22 Oct run (with analyst actions dated after each day removed) and, for 28 Oct, from that day's run. Days 23 to 27 Oct, missed during the Senate website outage, were filled in the same way.",
  "seen_sources": [
@@ -74,7 +74,7 @@
     "BHE": {
      "shares": 1.87669927,
      "entry_price": 70.62,
-     "price": 60.09,
+     "price": 62.35,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -241,15 +241,19 @@
       [
        "2026-12-01",
        60.09
+      ],
+      [
+       "2026-12-02",
+       62.35
       ]
      ],
-     "value_gbp": 86.4,
-     "move_pct": -14.9
+     "value_gbp": 89.91,
+     "move_pct": -11.7
     },
     "ON": {
      "shares": 1.84021803,
      "entry_price": 72.02,
-     "price": 68.29,
+     "price": 72.42,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -416,15 +420,19 @@
       [
        "2026-12-01",
        68.29
+      ],
+      [
+       "2026-12-02",
+       72.42
       ]
      ],
-     "value_gbp": 96.28,
-     "move_pct": -5.2
+     "value_gbp": 102.4,
+     "move_pct": 0.6
     },
     "CACI": {
      "shares": 0.21574206,
      "entry_price": 614.31,
-     "price": 626.76,
+     "price": 630.48,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -591,15 +599,19 @@
       [
        "2026-12-01",
        626.76
+      ],
+      [
+       "2026-12-02",
+       630.48
       ]
      ],
-     "value_gbp": 103.6,
-     "move_pct": 2.0
+     "value_gbp": 104.52,
+     "move_pct": 2.6
     },
     "OLN": {
      "shares": 8.46853052,
      "entry_price": 15.65,
-     "price": 17.2,
+     "price": 16.95,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -766,15 +778,19 @@
       [
        "2026-12-01",
        17.2
+      ],
+      [
+       "2026-12-02",
+       16.95
       ]
      ],
-     "value_gbp": 111.6,
-     "move_pct": 9.9
+     "value_gbp": 110.3,
+     "move_pct": 8.3
     },
     "RIG": {
      "shares": 23.58229584,
      "entry_price": 5.62,
-     "price": 5.08,
+     "price": 5.21,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -941,10 +957,14 @@
       [
        "2026-12-01",
        5.08
+      ],
+      [
+       "2026-12-02",
+       5.21
       ]
      ],
-     "value_gbp": 91.79,
-     "move_pct": -9.6
+     "value_gbp": 94.41,
+     "move_pct": -7.3
     }
    },
    "ledger": [
@@ -997,7 +1017,7 @@
     "PRAX": {
      "shares": 0.54819864,
      "entry_price": 241.76,
-     "price": 369.48,
+     "price": 389.36,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -1165,15 +1185,19 @@
       [
        "2026-12-01",
        369.48
+      ],
+      [
+       "2026-12-02",
+       389.36
       ]
      ],
-     "value_gbp": 155.19,
-     "move_pct": 52.8
+     "value_gbp": 164.01,
+     "move_pct": 61.1
     },
     "META": {
      "shares": 0.20445598836469517,
      "entry_price": 623.64,
-     "price": 633.47,
+     "price": 647.97,
      "entry_date": "2026-11-12",
      "cost_gbp": 96.53365959032777,
      "buyers": [
@@ -1256,15 +1280,19 @@
       [
        "2026-12-01",
        633.47
+      ],
+      [
+       "2026-12-02",
+       647.97
       ]
      ],
-     "value_gbp": 99.23,
-     "move_pct": 1.6
+     "value_gbp": 101.8,
+     "move_pct": 3.9
     },
     "IBKR": {
      "shares": 1.4318519097897902,
      "entry_price": 76.3,
-     "price": 79.05,
+     "price": 76.0,
      "entry_date": "2026-11-18",
      "cost_gbp": 83.194351866778,
      "buyers": [
@@ -1326,15 +1354,19 @@
       [
        "2026-12-01",
        79.05
+      ],
+      [
+       "2026-12-02",
+       76.0
       ]
      ],
-     "value_gbp": 86.72,
-     "move_pct": 3.6
+     "value_gbp": 83.62,
+     "move_pct": -0.4
     },
     "MSFT": {
      "shares": 0.2455953107288891,
      "entry_price": 514.67,
-     "price": 487.2,
+     "price": 475.46,
      "entry_date": "2026-11-19",
      "cost_gbp": 96.53279822651994,
      "buyers": [
@@ -1395,10 +1427,14 @@
       [
        "2026-12-01",
        487.2
+      ],
+      [
+       "2026-12-02",
+       475.46
       ]
      ],
-     "value_gbp": 91.68,
-     "move_pct": -5.3
+     "value_gbp": 89.73,
+     "move_pct": -7.6
     }
    },
    "ledger": [
@@ -1545,7 +1581,7 @@
     "SPY": {
      "shares": 0.86821161,
      "entry_price": 763.25,
-     "price": 732.92,
+     "price": 739.05,
      "entry_date": "2026-10-18",
      "cost_gbp": 500.0,
      "buyers": [],
@@ -1710,10 +1746,14 @@
       [
        "2026-12-01",
        732.92
+      ],
+      [
+       "2026-12-02",
+       739.05
       ]
      ],
-     "value_gbp": 487.54,
-     "move_pct": -4.0
+     "value_gbp": 493.05,
+     "move_pct": -3.2
     }
    },
    "ledger": [
@@ -1968,6 +2008,12 @@
    "copy": 489.67,
    "filtered": 513.35,
    "sp500": 487.54
+  },
+  {
+   "date": "2026-12-02",
+   "copy": 501.54,
+   "filtered": 519.69,
+   "sp500": 493.05
   }
  ],
  "archived": [
@@ -1982,7 +2028,7 @@
    }
   }
  ],
- "fx_gbpusd": 1.305193305015564,
+ "fx_gbpusd": 1.3014055490493774,
  "replaced": [
   {
    "rules_version": 2,
@@ -1996,5 +2042,5 @@
    "note": "Replaced by a replay of the same period under version 3 rules on 28 Oct 2026"
   }
  ],
- "last_full_run": "2026-12-01"
+ "last_full_run": "2026-12-02"
 }
