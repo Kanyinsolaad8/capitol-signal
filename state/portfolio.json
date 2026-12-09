@@ -82,7 +82,7 @@
     "BHE": {
      "shares": 1.87669927,
      "entry_price": 70.62,
-     "price": 58.23,
+     "price": 59.54,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -276,16 +276,16 @@
       ],
       [
        "2026-12-09",
-       58.23
+       59.54
       ]
      ],
-     "value_gbp": 83.95,
-     "move_pct": -17.5
+     "value_gbp": 85.61,
+     "move_pct": -15.7
     },
     "ON": {
      "shares": 1.84021803,
      "entry_price": 72.02,
-     "price": 62.22,
+     "price": 64.49,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -479,16 +479,16 @@
       ],
       [
        "2026-12-09",
-       62.22
+       64.49
       ]
      ],
-     "value_gbp": 87.96,
-     "move_pct": -13.6
+     "value_gbp": 90.92,
+     "move_pct": -10.5
     },
     "CACI": {
      "shares": 0.21574206,
      "entry_price": 614.31,
-     "price": 735.69,
+     "price": 733.33,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -682,16 +682,16 @@
       ],
       [
        "2026-12-09",
-       735.69
+       733.33
       ]
      ],
-     "value_gbp": 121.93,
-     "move_pct": 19.8
+     "value_gbp": 121.21,
+     "move_pct": 19.4
     },
     "OLN": {
      "shares": 8.46853052,
      "entry_price": 15.65,
-     "price": 15.91,
+     "price": 16.36,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -885,16 +885,16 @@
       ],
       [
        "2026-12-09",
-       15.91
+       16.36
       ]
      ],
-     "value_gbp": 103.5,
-     "move_pct": 1.7
+     "value_gbp": 106.14,
+     "move_pct": 4.5
     },
     "RIG": {
      "shares": 23.58229584,
      "entry_price": 5.62,
-     "price": 4.73,
+     "price": 4.92,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -1088,11 +1088,11 @@
       ],
       [
        "2026-12-09",
-       4.73
+       4.92
       ]
      ],
-     "value_gbp": 85.69,
-     "move_pct": -15.8
+     "value_gbp": 88.89,
+     "move_pct": -12.5
     }
    },
    "ledger": [
@@ -1145,7 +1145,7 @@
     "PRAX": {
      "shares": 0.54819864,
      "entry_price": 241.76,
-     "price": 371.0,
+     "price": 373.58,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -1340,16 +1340,16 @@
       ],
       [
        "2026-12-09",
-       371.0
+       373.58
       ]
      ],
-     "value_gbp": 156.24,
-     "move_pct": 53.5
+     "value_gbp": 156.9,
+     "move_pct": 54.5
     },
     "META": {
      "shares": 0.20445598836469517,
      "entry_price": 623.64,
-     "price": 660.62,
+     "price": 651.17,
      "entry_date": "2026-11-12",
      "cost_gbp": 96.53365959032777,
      "buyers": [
@@ -1459,16 +1459,16 @@
       ],
       [
        "2026-12-09",
-       660.62
+       651.17
       ]
      ],
-     "value_gbp": 103.76,
-     "move_pct": 5.9
+     "value_gbp": 102.0,
+     "move_pct": 4.4
     },
     "IBKR": {
      "shares": 1.4318519097897902,
      "entry_price": 76.3,
-     "price": 77.98,
+     "price": 79.73,
      "entry_date": "2026-11-18",
      "cost_gbp": 83.194351866778,
      "buyers": [
@@ -1557,16 +1557,16 @@
       ],
       [
        "2026-12-09",
-       77.98
+       79.73
       ]
      ],
-     "value_gbp": 85.77,
-     "move_pct": 2.2
+     "value_gbp": 87.46,
+     "move_pct": 4.5
     },
     "MSFT": {
      "shares": 0.2455953107288891,
      "entry_price": 514.67,
-     "price": 476.88,
+     "price": 457.89,
      "entry_date": "2026-11-19",
      "cost_gbp": 96.53279822651994,
      "buyers": [
@@ -1654,11 +1654,11 @@
       ],
       [
        "2026-12-09",
-       476.88
+       457.89
       ]
      ],
-     "value_gbp": 89.97,
-     "move_pct": -7.3
+     "value_gbp": 86.16,
+     "move_pct": -11.0
     }
    },
    "ledger": [
@@ -1805,7 +1805,7 @@
     "SPY": {
      "shares": 0.86821161,
      "entry_price": 763.25,
-     "price": 724.36,
+     "price": 724.75,
      "entry_date": "2026-10-18",
      "cost_gbp": 500.0,
      "buyers": [],
@@ -1997,11 +1997,11 @@
       ],
       [
        "2026-12-09",
-       724.36
+       724.75
       ]
      ],
-     "value_gbp": 483.12,
-     "move_pct": -5.1
+     "value_gbp": 482.08,
+     "move_pct": -5.0
     }
    },
    "ledger": [
@@ -2295,9 +2295,9 @@
   },
   {
    "date": "2026-12-09",
-   "copy": 483.03,
-   "filtered": 516.28,
-   "sp500": 483.12
+   "copy": 492.77,
+   "filtered": 513.06,
+   "sp500": 482.08
   }
  ],
  "archived": [
@@ -2312,7 +2312,7 @@
    }
   }
  ],
- "fx_gbpusd": 1.3017443418502808,
+ "fx_gbpusd": 1.3052616119384766,
  "replaced": [
   {
    "rules_version": 2,
