@@ -3,7 +3,7 @@
  "start_gbp": 500.0,
  "fx_fee": 0.0015,
  "slots": 5,
- "last_run": "2026-12-08",
+ "last_run": "2026-12-09",
  "rules_version": 3,
  "rules": "The \u00a3500 paper test. Two strategies side by side, plus the S&P 500 as the yardstick.\n\n  copy      Autopilot-style: copy freshly filed buys (biggest reported amounts first); sell only when a\n            politician who bought it files a sale.\n  filtered  Your version. Buy only when ALL of these hold:\n              - Political link >= 1 of 3 (several members bought, committee link, bill link)\n              - analysts rate it Buy or Strong Buy, and the mean target is >= 15% above the price\n              - Market checks >= 4 of 7 (consensus, upside, EPS growth, cheaper than peers, analyst\n                momentum, estimates rising, new US government contracts)\n              - results are not due within 7 days, and analysts are not turning negative\n            Sell when a buyer files a sale, analysts cut to Hold or worse, upside to target falls under 5%\n            (or the target is reached), analysts turn negative (2+ downgrades or target cuts in 30 days,\n            more than upgrades), or the price falls 15% below entry (stop-loss).\n  sp500     The same \u00a3500 put into the S&P 500 (SPY) on day one and left alone.\n\nPaper money only: nothing here connects to a broker. Each strategy models the same \u00a3500 so you can see which\none you'd rather have put your real \u00a3500 into. Cash is held in pounds; every buy and sell converts at that\nday's GBP/USD rate with a 0.15% currency fee (typical of UK app brokers). Fills use the latest closing price\nand fractional shares. 5 slots: each new buy uses the free cash divided by the empty slots.\n\nNote: on 28 Oct 2026 the political-link bar was lowered from 2 of 3 to 1 of 3, and buys that analysts are turning against were blocked. The test was replayed from day one (18 Oct) under these rules rather than restarted: each day used the previous close and only the filings known by then. Analyst data came from the 22 Oct run (with analyst actions dated after each day removed) and, for 28 Oct, from that day's run. Days 23 to 27 Oct, missed during the Senate website outage, were filled in the same way.",
  "seen_sources": [
@@ -57,9 +57,11 @@
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+  "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+  "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
   "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
   "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/",
   "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
@@ -271,6 +273,10 @@
       [
        "2026-12-08",
        58.23
+      ],
+      [
+       "2026-12-09",
+       58.23
       ]
      ],
      "value_gbp": 83.95,
@@ -469,6 +475,10 @@
       ],
       [
        "2026-12-08",
+       62.22
+      ],
+      [
+       "2026-12-09",
        62.22
       ]
      ],
@@ -669,6 +679,10 @@
       [
        "2026-12-08",
        735.69
+      ],
+      [
+       "2026-12-09",
+       735.69
       ]
      ],
      "value_gbp": 121.93,
@@ -868,9 +882,13 @@
       [
        "2026-12-08",
        15.91
+      ],
+      [
+       "2026-12-09",
+       15.91
       ]
      ],
-     "value_gbp": 103.51,
+     "value_gbp": 103.5,
      "move_pct": 1.7
     },
     "RIG": {
@@ -1066,6 +1084,10 @@
       ],
       [
        "2026-12-08",
+       4.73
+      ],
+      [
+       "2026-12-09",
        4.73
       ]
      ],
@@ -1315,9 +1337,13 @@
       [
        "2026-12-08",
        371.0
+      ],
+      [
+       "2026-12-09",
+       371.0
       ]
      ],
-     "value_gbp": 156.25,
+     "value_gbp": 156.24,
      "move_pct": 53.5
     },
     "META": {
@@ -1430,6 +1456,10 @@
       [
        "2026-12-08",
        660.62
+      ],
+      [
+       "2026-12-09",
+       660.62
       ]
      ],
      "value_gbp": 103.76,
@@ -1524,9 +1554,13 @@
       [
        "2026-12-08",
        77.98
+      ],
+      [
+       "2026-12-09",
+       77.98
       ]
      ],
-     "value_gbp": 85.78,
+     "value_gbp": 85.77,
      "move_pct": 2.2
     },
     "MSFT": {
@@ -1617,9 +1651,13 @@
       [
        "2026-12-08",
        476.88
+      ],
+      [
+       "2026-12-09",
+       476.88
       ]
      ],
-     "value_gbp": 89.98,
+     "value_gbp": 89.97,
      "move_pct": -7.3
     }
    },
@@ -1956,9 +1994,13 @@
       [
        "2026-12-08",
        724.36
+      ],
+      [
+       "2026-12-09",
+       724.36
       ]
      ],
-     "value_gbp": 483.14,
+     "value_gbp": 483.12,
      "move_pct": -5.1
     }
    },
@@ -2250,6 +2292,12 @@
    "copy": 483.05,
    "filtered": 516.3,
    "sp500": 483.14
+  },
+  {
+   "date": "2026-12-09",
+   "copy": 483.03,
+   "filtered": 516.28,
+   "sp500": 483.12
   }
  ],
  "archived": [
@@ -2264,7 +2312,7 @@
    }
   }
  ],
- "fx_gbpusd": 1.301676630973816,
+ "fx_gbpusd": 1.3017443418502808,
  "replaced": [
   {
    "rules_version": 2,
@@ -2278,5 +2326,5 @@
    "note": "Replaced by a replay of the same period under version 3 rules on 28 Oct 2026"
   }
  ],
- "last_full_run": "2026-12-08"
+ "last_full_run": "2026-12-09"
 }
