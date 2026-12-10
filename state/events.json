@@ -1,12 +1,20 @@
 {
- "mode": "mark",
- "date": "2026-12-09",
- "events": [],
+ "mode": "daily",
+ "date": "2026-12-10",
+ "events": [
+  {
+   "strategy": "filtered",
+   "action": "BUY",
+   "ticker": "MRVL",
+   "gbp": 80.54,
+   "reason": "Political link 1/3, data 4/7, strong buy, 65% to target"
+  }
+ ],
  "latest": {
-  "date": "2026-12-09",
-  "copy": 492.77,
-  "filtered": 513.06,
-  "sp500": 482.08
+  "date": "2026-12-10",
+  "copy": 493.3,
+  "filtered": 513.4,
+  "sp500": 482.59
  },
  "start_gbp": 500.0,
  "start_date": "2026-10-18"
