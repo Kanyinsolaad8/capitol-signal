@@ -3,7 +3,7 @@
  "start_gbp": 500.0,
  "fx_fee": 0.0015,
  "slots": 5,
- "last_run": "2026-12-09",
+ "last_run": "2026-12-10",
  "rules_version": 3,
  "rules": "The \u00a3500 paper test. Two strategies side by side, plus the S&P 500 as the yardstick.\n\n  copy      Autopilot-style: copy freshly filed buys (biggest reported amounts first); sell only when a\n            politician who bought it files a sale.\n  filtered  Your version. Buy only when ALL of these hold:\n              - Political link >= 1 of 3 (several members bought, committee link, bill link)\n              - analysts rate it Buy or Strong Buy, and the mean target is >= 15% above the price\n              - Market checks >= 4 of 7 (consensus, upside, EPS growth, cheaper than peers, analyst\n                momentum, estimates rising, new US government contracts)\n              - results are not due within 7 days, and analysts are not turning negative\n            Sell when a buyer files a sale, analysts cut to Hold or worse, upside to target falls under 5%\n            (or the target is reached), analysts turn negative (2+ downgrades or target cuts in 30 days,\n            more than upgrades), or the price falls 15% below entry (stop-loss).\n  sp500     The same \u00a3500 put into the S&P 500 (SPY) on day one and left alone.\n\nPaper money only: nothing here connects to a broker. Each strategy models the same \u00a3500 so you can see which\none you'd rather have put your real \u00a3500 into. Cash is held in pounds; every buy and sell converts at that\nday's GBP/USD rate with a 0.15% currency fee (typical of UK app brokers). Fills use the latest closing price\nand fractional shares. 5 slots: each new buy uses the free cash divided by the empty slots.\n\nNote: on 28 Oct 2026 the political-link bar was lowered from 2 of 3 to 1 of 3, and buys that analysts are turning against were blocked. The test was replayed from day one (18 Oct) under these rules rather than restarted: each day used the previous close and only the filings known by then. Analyst data came from the 22 Oct run (with analyst actions dated after each day removed) and, for 28 Oct, from that day's run. Days 23 to 27 Oct, missed during the Senate website outage, were filled in the same way.",
  "seen_sources": [
@@ -57,10 +57,12 @@
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+  "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+  "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
   "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
   "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/",
@@ -277,9 +279,13 @@
       [
        "2026-12-09",
        59.54
+      ],
+      [
+       "2026-12-10",
+       59.54
       ]
      ],
-     "value_gbp": 85.61,
+     "value_gbp": 85.7,
      "move_pct": -15.7
     },
     "ON": {
@@ -480,9 +486,13 @@
       [
        "2026-12-09",
        64.49
+      ],
+      [
+       "2026-12-10",
+       64.49
       ]
      ],
-     "value_gbp": 90.92,
+     "value_gbp": 91.02,
      "move_pct": -10.5
     },
     "CACI": {
@@ -683,9 +693,13 @@
       [
        "2026-12-09",
        733.33
+      ],
+      [
+       "2026-12-10",
+       733.33
       ]
      ],
-     "value_gbp": 121.21,
+     "value_gbp": 121.34,
      "move_pct": 19.4
     },
     "OLN": {
@@ -886,9 +900,13 @@
       [
        "2026-12-09",
        16.36
+      ],
+      [
+       "2026-12-10",
+       16.36
       ]
      ],
-     "value_gbp": 106.14,
+     "value_gbp": 106.26,
      "move_pct": 4.5
     },
     "RIG": {
@@ -1089,9 +1107,13 @@
       [
        "2026-12-09",
        4.92
+      ],
+      [
+       "2026-12-10",
+       4.92
       ]
      ],
-     "value_gbp": 88.89,
+     "value_gbp": 88.99,
      "move_pct": -12.5
     }
    },
@@ -1140,7 +1162,7 @@
   },
   "filtered": {
    "label": "Your filtered version",
-   "cash_gbp": 80.53876610725749,
+   "cash_gbp": 0.0,
    "positions": {
     "PRAX": {
      "shares": 0.54819864,
@@ -1341,9 +1363,13 @@
       [
        "2026-12-09",
        373.58
+      ],
+      [
+       "2026-12-10",
+       373.58
       ]
      ],
-     "value_gbp": 156.9,
+     "value_gbp": 157.07,
      "move_pct": 54.5
     },
     "META": {
@@ -1460,9 +1486,13 @@
       [
        "2026-12-09",
        651.17
+      ],
+      [
+       "2026-12-10",
+       651.17
       ]
      ],
-     "value_gbp": 102.0,
+     "value_gbp": 102.11,
      "move_pct": 4.4
     },
     "IBKR": {
@@ -1558,9 +1588,13 @@
       [
        "2026-12-09",
        79.73
+      ],
+      [
+       "2026-12-10",
+       79.73
       ]
      ],
-     "value_gbp": 87.46,
+     "value_gbp": 87.56,
      "move_pct": 4.5
     },
     "MSFT": {
@@ -1655,10 +1689,40 @@
       [
        "2026-12-09",
        457.89
+      ],
+      [
+       "2026-12-10",
+       457.89
       ]
      ],
-     "value_gbp": 86.16,
+     "value_gbp": 86.25,
      "move_pct": -11.0
+    },
+    "MRVL": {
+     "shares": 0.681402611770936,
+     "entry_price": 153.88,
+     "price": 153.88,
+     "entry_date": "2026-12-10",
+     "cost_gbp": 80.53876610725749,
+     "buyers": [
+      "Maria Elvira Salazar"
+     ],
+     "reason": "Political link 1/3, data 4/7, strong buy, 65% to target",
+     "target_at_entry": 254.33054,
+     "targets_at_entry": {
+      "low": 145.0,
+      "median": 250.0,
+      "mean": 254.33054,
+      "high": 370.0
+     },
+     "history": [
+      [
+       "2026-12-10",
+       153.88
+      ]
+     ],
+     "value_gbp": 80.42,
+     "move_pct": 0.0
     }
    },
    "ledger": [
@@ -1795,6 +1859,14 @@
      "price": 329.0389,
      "pnl_pct": -19.5,
      "reason": "Stop-loss: -20% from entry"
+    },
+    {
+     "date": "2026-12-10",
+     "action": "BUY",
+     "ticker": "MRVL",
+     "gbp": 80.54,
+     "price": 153.88,
+     "reason": "Political link 1/3, data 4/7, strong buy, 65% to target"
     }
    ]
   },
@@ -1998,9 +2070,13 @@
       [
        "2026-12-09",
        724.75
+      ],
+      [
+       "2026-12-10",
+       724.75
       ]
      ],
-     "value_gbp": 482.08,
+     "value_gbp": 482.59,
      "move_pct": -5.0
     }
    },
@@ -2298,6 +2374,12 @@
    "copy": 492.77,
    "filtered": 513.06,
    "sp500": 482.08
+  },
+  {
+   "date": "2026-12-10",
+   "copy": 493.3,
+   "filtered": 513.4,
+   "sp500": 482.59
   }
  ],
  "archived": [
@@ -2312,7 +2394,7 @@
    }
   }
  ],
- "fx_gbpusd": 1.3052616119384766,
+ "fx_gbpusd": 1.303865909576416,
  "replaced": [
   {
    "rules_version": 2,
@@ -2326,5 +2408,5 @@
    "note": "Replaced by a replay of the same period under version 3 rules on 28 Oct 2026"
   }
  ],
- "last_full_run": "2026-12-09"
+ "last_full_run": "2026-12-10"
 }
