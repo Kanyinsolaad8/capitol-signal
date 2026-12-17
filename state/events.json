@@ -4,9 +4,9 @@
  "events": [],
  "latest": {
   "date": "2026-12-17",
-  "copy": 482.97,
-  "filtered": 533.61,
-  "sp500": 485.26
+  "copy": 488.0,
+  "filtered": 539.45,
+  "sp500": 486.91
  },
  "start_gbp": 500.0,
  "start_date": "2026-10-18"
