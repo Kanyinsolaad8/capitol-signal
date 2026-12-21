@@ -1,12 +1,29 @@
 {
- "mode": "weekly",
- "date": "2026-12-20",
- "events": [],
+ "mode": "daily",
+ "date": "2026-12-21",
+ "events": [
+  {
+   "strategy": "filtered",
+   "action": "SELL",
+   "ticker": "META",
+   "gbp": 116.75,
+   "pnl_pct": 20.9,
+   "reason": "Analysts turning negative: 2 downgrades or target cuts in 30 days"
+  },
+  {
+   "strategy": "filtered",
+   "action": "SELL",
+   "ticker": "MRVL",
+   "gbp": 91.14,
+   "pnl_pct": 13.2,
+   "reason": "Analysts turning negative: 13 downgrades or target cuts in 30 days"
+  }
+ ],
  "latest": {
-  "date": "2026-12-20",
-  "copy": 499.88,
-  "filtered": 521.37,
-  "sp500": 494.46
+  "date": "2026-12-21",
+  "copy": 500.16,
+  "filtered": 536.6,
+  "sp500": 496.17
  },
  "start_gbp": 500.0,
  "start_date": "2026-10-18"
