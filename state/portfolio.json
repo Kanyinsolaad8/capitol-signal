@@ -94,7 +94,7 @@
     "BHE": {
      "shares": 1.87669927,
      "entry_price": 70.62,
-     "price": 62.34,
+     "price": 62.4,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -328,16 +328,16 @@
       ],
       [
        "2026-12-21",
-       62.34
+       62.4
       ]
      ],
-     "value_gbp": 91.55,
-     "move_pct": -11.7
+     "value_gbp": 91.66,
+     "move_pct": -11.6
     },
     "ON": {
      "shares": 1.84021803,
      "entry_price": 72.02,
-     "price": 70.16,
+     "price": 70.145,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -571,16 +571,16 @@
       ],
       [
        "2026-12-21",
-       70.16
+       70.145
       ]
      ],
-     "value_gbp": 101.03,
+     "value_gbp": 101.04,
      "move_pct": -2.6
     },
     "CACI": {
      "shares": 0.21574206,
      "entry_price": 614.31,
-     "price": 723.4425,
+     "price": 722.135,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -814,16 +814,16 @@
       ],
       [
        "2026-12-21",
-       723.4425
+       722.135
       ]
      ],
-     "value_gbp": 122.13,
-     "move_pct": 17.8
+     "value_gbp": 121.94,
+     "move_pct": 17.6
     },
     "OLN": {
      "shares": 8.46853052,
      "entry_price": 15.65,
-     "price": 14.325,
+     "price": 14.65,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -1057,16 +1057,16 @@
       ],
       [
        "2026-12-21",
-       14.325
+       14.65
       ]
      ],
-     "value_gbp": 94.93,
-     "move_pct": -8.5
+     "value_gbp": 97.11,
+     "move_pct": -6.4
     },
     "RIG": {
      "shares": 23.58229584,
      "entry_price": 5.62,
-     "price": 4.905,
+     "price": 4.9849,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -1300,11 +1300,11 @@
       ],
       [
        "2026-12-21",
-       4.905
+       4.9849
       ]
      ],
-     "value_gbp": 90.52,
-     "move_pct": -12.7
+     "value_gbp": 92.01,
+     "move_pct": -11.3
     }
    },
    "ledger": [
@@ -1357,7 +1357,7 @@
     "PRAX": {
      "shares": 0.54819864,
      "entry_price": 241.76,
-     "price": 345.835,
+     "price": 332.085,
      "entry_date": "2026-10-18",
      "cost_gbp": 100.0,
      "buyers": [
@@ -1592,16 +1592,16 @@
       ],
       [
        "2026-12-21",
-       345.835
+       332.085
       ]
      ],
-     "value_gbp": 148.36,
-     "move_pct": 43.0
+     "value_gbp": 142.49,
+     "move_pct": 37.4
     },
     "IBKR": {
      "shares": 1.4318519097897902,
      "entry_price": 76.3,
-     "price": 82.86,
+     "price": 83.58,
      "entry_date": "2026-11-18",
      "cost_gbp": 83.194351866778,
      "buyers": [
@@ -1730,16 +1730,16 @@
       ],
       [
        "2026-12-21",
-       82.86
+       83.58
       ]
      ],
-     "value_gbp": 92.84,
-     "move_pct": 8.6
+     "value_gbp": 93.67,
+     "move_pct": 9.5
     },
     "WFC": {
      "shares": 1.4297920261170955,
      "entry_price": 73.23,
-     "price": 78.215,
+     "price": 78.66,
      "entry_date": "2026-12-16",
      "cost_gbp": 81.7569428306671,
      "buyers": [
@@ -1773,11 +1773,11 @@
       ],
       [
        "2026-12-21",
-       78.215
+       78.66
       ]
      ],
-     "value_gbp": 87.51,
-     "move_pct": 6.8
+     "value_gbp": 88.03,
+     "move_pct": 7.4
     }
    },
    "ledger": [
@@ -1967,7 +1967,7 @@
     "SPY": {
      "shares": 0.86821161,
      "entry_price": 763.25,
-     "price": 730.3,
+     "price": 730.225,
      "entry_date": "2026-10-18",
      "cost_gbp": 500.0,
      "buyers": [],
@@ -2199,10 +2199,10 @@
       ],
       [
        "2026-12-21",
-       730.3
+       730.225
       ]
      ],
-     "value_gbp": 496.17,
+     "value_gbp": 496.24,
      "move_pct": -4.3
     }
    },
@@ -2557,9 +2557,9 @@
   },
   {
    "date": "2026-12-21",
-   "copy": 500.16,
-   "filtered": 536.6,
-   "sp500": 496.17
+   "copy": 503.76,
+   "filtered": 532.08,
+   "sp500": 496.24
   }
  ],
  "archived": [
@@ -2574,7 +2574,7 @@
    }
   }
  ],
- "fx_gbpusd": 1.2779062986373901,
+ "fx_gbpusd": 1.2775959968566895,
  "replaced": [
   {
    "rules_version": 2,
