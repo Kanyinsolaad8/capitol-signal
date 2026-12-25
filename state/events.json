@@ -1,12 +1,12 @@
 {
- "mode": "mark",
- "date": "2026-12-24",
+ "mode": "daily",
+ "date": "2026-12-25",
  "events": [],
  "latest": {
-  "date": "2026-12-24",
-  "copy": 491.12,
-  "filtered": 536.12,
-  "sp500": 502.4
+  "date": "2026-12-25",
+  "copy": 491.46,
+  "filtered": 536.49,
+  "sp500": 502.75
  },
  "start_gbp": 500.0,
  "start_date": "2026-10-18"
