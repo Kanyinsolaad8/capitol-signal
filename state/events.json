@@ -1,12 +1,21 @@
 {
- "mode": "mark",
- "date": "2026-12-31",
- "events": [],
+ "mode": "daily",
+ "date": "2027-01-01",
+ "events": [
+  {
+   "strategy": "filtered",
+   "action": "SELL",
+   "ticker": "AEIS",
+   "gbp": 102.62,
+   "pnl_pct": -1.3,
+   "reason": "Analysts cut to none"
+  }
+ ],
  "latest": {
-  "date": "2026-12-31",
-  "copy": 490.0,
-  "filtered": 523.18,
-  "sp500": 495.58
+  "date": "2027-01-01",
+  "copy": 490.24,
+  "filtered": 523.2,
+  "sp500": 495.84
  },
  "start_gbp": 500.0,
  "start_date": "2026-10-18"
